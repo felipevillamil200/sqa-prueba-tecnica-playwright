@@ -1,0 +1,32 @@
+// public/cumpleanos.html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Cumpleaños</title>
+</head>
+<body>
+  <nav>
+    <a data-testid="nav-home" href="/index.html">Inicio</a>
+    <a data-testid="nav-amor" href="/amor.html">Amor</a>
+    <a data-testid="nav-cumple" href="/cumpleanos.html">Cumpleaños</a>
+    <a data-testid="nav-carrito" href="/carrito.html">Carrito</a>
+  </nav>
+
+  <h1>Productos - Cumpleaños</h1>
+
+  <div class="producto" data-testid="producto">
+    <span class="nombre">Globo de cumpleaños</span>
+    <span class="precio">5</span>
+    <button aria-label="Agregar al carrito">Agregar al carrito</button>
+  </div>
+
+  <div class="producto" data-testid="producto">
+    <span class="nombre">Torta de chocolate</span>
+    <span class="precio">20</span>
+    <button aria-label="Agregar al carrito">Agregar al carrito</button>
+  </div>
+
+  <script src="/js/cart.js"></script>
+</body>
+</html>

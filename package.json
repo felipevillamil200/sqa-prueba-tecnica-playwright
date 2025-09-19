@@ -1,0 +1,27 @@
+{
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^24.5.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  },
+  "name": "playwright_proyecto_final",
+  "version": "1.0.0",
+  "description": "## Estructura del proyecto - `/tests/e2e` : contiene los tests de los escenarios Amor y Cumpleaños. - `/pages` : Page Objects (HomePage, CategoriaPage, ProductoPage, CarritoPage). - `/fixtures` : datos de prueba (test-data.ts). - `playwright.config.ts` : configuración de Playwright (Chromium, HTML report, videos y traces).",
+  "main": "server.js",
+  "directories": {
+    "test": "tests"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "playwright": "^1.55.0",
+    "playwright-core": "^1.55.0"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
